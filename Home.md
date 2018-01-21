@@ -1,1 +1,1 @@
-Welcome to the structGen wiki!
+<p align=center><img alt="structGen logo" src="https://i.imgur.com/14ZiV4p.png"></p>
